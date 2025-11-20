@@ -1,0 +1,42 @@
+﻿<Window x:Class="Fractals.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Фрактальная графика - Главное меню" Height="450" Width="800"
+        Background="LightBlue">
+    <StackPanel>
+        <TextBlock  
+                   FontSize="24" 
+            />
+
+        <Button Name="btnBinaryTree" 
+                Content="Бинарное дерево" 
+                Click="BtnBinaryTree_Click" 
+                Width="200" 
+                Height="40" 
+                FontSize="16" 
+                FontWeight="Bold" 
+                Background="LightGreen"
+                Margin="0,0,0,20"
+                HorizontalAlignment="Center"/>
+
+        <Button Name="btnSnowFlake" 
+                Content="Снежинка" 
+                Click="BtnSnowFlake_Click" 
+                Width="200" 
+                Height="40" 
+                FontSize="16" 
+                FontWeight="Bold" 
+                Background="LightCoral"
+                Margin="0,0,0,20"
+                HorizontalAlignment="Center"/>
+
+        <Button Name="btnExit" 
+                Content="Выход" 
+                Click="BtnExit_Click" 
+                Width="100" 
+                Height="30" 
+                FontSize="14"
+                Background="LightGray"
+                HorizontalAlignment="Center"/>
+    </StackPanel>
+</Window>
